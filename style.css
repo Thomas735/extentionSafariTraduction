@@ -1,0 +1,31 @@
+/* Style du bouton injecté */
+#save-translation-btn {
+    background-color: #4285F4; /* Google Blue */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    transition: background-color 0.2s, transform 0.1s;
+    z-index: 9999;
+}
+
+#save-translation-btn:hover {
+    background-color: #3367D6;
+}
+
+#save-translation-btn:active {
+    transform: scale(0.98);
+}
+
+#save-translation-btn.success {
+    background-color: #0F9D58; /* Google Green */
+}
+
+#save-translation-btn.error {
+    background-color: #DB4437; /* Google Red */
+}
